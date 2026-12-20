@@ -90,3 +90,9 @@ A language provides `split`, `recognize` and `fingerprint`. A store provides `ge
 ## License
 
 Apache 2.0
+
+## Free vs paid
+
+The CLI and the GitHub Action are free and open (MIT, zero dependencies). The paid layer is for teams: a shared result store across repos, thresholds calibrated to your formal tool, custom recognizers for your RTL patterns, and CI integration. Flat commercial license from **$2,500** — `bits.abhi@gmail.com`. Support the project: https://github.com/sponsors/0x-auth
+
+Part of the same toolkit as [error-of](https://0x-auth.github.io/error-of/). Site: https://0x-auth.github.io/rv-verification-scheduler/
